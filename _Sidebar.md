@@ -1,7 +1,7 @@
 ## Sidebar
 **Project Description**  
-[General Description](Home)
-[Engineering Task Workflow](Engineering-Task-Workflow)
+- [General Description](Home)
+- [Engineering Task Workflow](Engineering-Task-Workflow)
 
 **UI Design Proposal:**
 
